@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar Sesión - SGG</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <button type="button" id="btnTheme" class="theme-toggle" aria-label="Cambiar Modo">
+    Cambiar Modo
+  </button>
+
+  <main>
+    <h1>Iniciar Sesión</h1>
+
+    <form id="loginForm" novalidate>
+      <div class="form-group">
+        <label for="loginEmail">Usuario o Email:</label>
+        <input
+          type="email"
+          id="loginEmail"
+          name="email"
+          placeholder="Ingresá tu usuario o correo"
+          autocomplete="email"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="loginPassword">Contraseña:</label>
+        <input
+          type="password"
+          id="loginPassword"
+          name="password"
+          placeholder="Ingresá tu contraseña"
+          autocomplete="current-password"
+          required
+        />
+      </div>
+
+      <button
+        type="button"
+        class="toggle-password"
+        data-target="loginPassword"
+        aria-label="Mostrar contraseña"
+      >
+        Mostrar
+      </button>
+
+      <button type="submit" id="btnLogin" class="btn-primary">Ingresar</button>
+    </form>
+
+    <div id="loginMessage" class="message" role="alert" aria-live="polite"></div>
+
+    <nav class="auth-links" aria-label="Opciones de cuenta">
+      <a href="registro.html">Crear cuenta</a>
+      <a href="recuperar.html">Recuperar contraseña</a>
+    </nav>
+  </main>
+
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
